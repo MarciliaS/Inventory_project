@@ -1,0 +1,62 @@
+{
+    "R001": {
+        "name": "PBS Buffer",
+        "quantity": 15,
+        "unit": "bottles",
+        "expiration": "2026-12-15"
+    },
+    "R002": {
+        "name": "Ethanol",
+        "quantity": 8,
+        "unit": "liters",
+        "expiration": "2027-03-20"
+    },
+    "R003": {
+        "name": "Tris Buffer",
+        "quantity": 3,
+        "unit": "bottles",
+        "expiration": "2026-11-20"
+    },
+    "R004": {
+        "name": "Alcohol",
+        "quantity": -4,
+        "unit": "bottles",
+        "expiration": "2027-02-19"
+    },
+    "R005": {
+        "name": "Sodium Chloride",
+        "quantity": "abc",
+        "unit": "bottles",
+        "expiration": "2027-05-10"
+    },
+    "R006": {
+        "name": "Test Buffer",
+        "quantity": "",
+        "unit": "bottles",
+        "expiration": "2027-06-15"
+    },
+    "R007": {
+        "name": "xilene",
+        "quantity": 10,
+        "unit": "bootle",
+        "expiration": "2028-02-10"
+    },
+    "R008": {
+        "name": "stevia",
+        "quantity": 5,
+        "unit": "bootle",
+        "expiration": "2027-02-10"
+    },
+    "R009": {
+        "name": "eosin",
+        "quantity": 3,
+        "unit": "bootle",
+        "expiration": "2028-09-09"
+    },
+    "R010": {
+        "name": "alcohol 95%",
+        "quantity": 9,
+        "unit": "bootle",
+        "expiration": "2029-02-11"
+    }
+}
